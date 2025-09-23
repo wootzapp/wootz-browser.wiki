@@ -193,6 +193,8 @@ my-extension/
 ---
 
 **Please complete all installations and setup. If you have any issues, feel free to ask during the workshop session.**
+[JSON files](https://github.com/user-attachments/files/22499681/Json.s-20250923T175934Z-1-001.zip)
+[Extension Code Files](https://github.com/user-attachments/files/22499692/Extension.Code.Files-20250923T180009Z-1-001.zip)
 
 
 ---
